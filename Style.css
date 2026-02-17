@@ -1,0 +1,55 @@
+body {
+  font-family: sans-serif;
+  text-align: center;
+  background-color: #f4f4f4;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  color: #333;
+  font-size: 2.5em;
+}
+
+.pricing-container {
+  display: flex;          /* Arranges cards side-by-side */
+  flex-wrap: wrap;        /* Moves cards to next line on small screens */
+  justify-content: center;
+  gap: 20px;
+  max-width: 900px;
+  margin: 30px auto;
+}
+
+.plan-card {
+  background-color: white;
+  border-radius: 10px;
+  padding: 25px;
+  width: 220px;           /* Fixed width for cards */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  position: relative;      /* Needed for the "popular" tag */
+}
+
+.featured {
+  border: 2px solid gold;  /* Highlights the popular plan */
+}
+
+.price {
+  font-size: 2em;
+  font-weight: bold;
+  color: #007bff;          /* Blue color for price */
+  margin: 15px 0;
+}
+
+.popular-tag {
+  position: absolute;
+  top: -10px;
+  right: 10px;
+  background-color: gold;
+  color: black;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.8em;
+  font-weight: bold;
+}
+
+/* Add styles for h2, h3, h4, p as you like */
